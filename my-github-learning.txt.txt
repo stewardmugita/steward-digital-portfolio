@@ -1,0 +1,19 @@
+
+MY GITHUB LEARNING JOURNEY
+
+Name: Steward Herman Mugita
+GitHub Username: stewardmugita
+
+What I have learned:
+1. Creating a GitHub account.
+2. Creating repositories.
+3. Editing README files.
+4. Creating and uploading CSV files.
+5. Using GitHub Desktop.
+6. Cloning repositories.
+
+My next goals:
+- Learn Git commands.
+- Build professional projects.
+- Develop my digital portfolio.
+- Improve my technical skills.
